@@ -61,7 +61,7 @@ CodeAlpha_Data_Analytics/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Shubham9628-sk/CodeAlpha_Data_Analytics.git
 ```
 
 Install dependencies:
